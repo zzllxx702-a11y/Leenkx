@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090b10"><meta name="description" content="Leenkx — Cyber Command OS">
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css">
+<title>Leenkx — Cyber Command OS</title>
+</head>
+<body>
+<header class="top"><a class="brand" href="#">◈ LEENKX</a><span class="tag">CYBER COMMAND OS</span><button id="theme">تبديل المظهر</button></header>
+<div class="shell">
+<aside class="sidebar"><div class="logo">◈</div><h2>Leenkx</h2><p class="muted">مساحة الأمن السيبراني</p>
+<nav>
+<button class="nav active" data-page="home">الرئيسية</button>
+<button class="nav" data-page="social">اكتشاف اجتماعي</button>
+<button class="nav" data-page="tools">الأدوات</button>
+<button class="nav" data-page="linux">أوامر Linux</button>
+<button class="nav" data-page="academy">الأكاديمية</button>
+<button class="nav" data-page="security">مركز الحماية</button>
+</nav></aside>
+<main>
+<section id="home" class="page active"><div class="hero"><p class="eyebrow">WELCOME TO YOUR WORKSPACE</p><h1>مرحباً بك في <em>Leenkx</em></h1><p>مساحة تعليمية لاستكشاف الأمن السيبراني بأمان.</p></div>
+<div class="cards"><article><b>01</b><h3>Social Discovery</h3><p>نظّم روابط الحسابات العامة التي تعرفها.</p></article><article><b>02</b><h3>Cyber Tools</h3><p>أدوات بسيطة تعمل محلياً داخل المتصفح.</p></article><article><b>03</b><h3>Cyber Academy</h3><p>تعلم المفاهيم والممارسات الآمنة.</p></article></div></section>
+<section id="social" class="page"><h1>الاكتشاف الاجتماعي</h1><p class="muted">أضف روابط عامة بنفسك. لا يبحث هذا النموذج داخل المنصات ولا يكشف الحسابات الخاصة.</p><div class="panel"><label>اسم المنصة</label><select id="platform"><option>Instagram</option><option>TikTok</option><option>Snapchat</option><option>Telegram</option><option>Pinterest</option><option>Roblox</option><option>Discord</option><option>WhatsApp</option><option>Facebook</option><option>X</option><option>Threads</option><option>Reddit</option></select><label>رابط الحساب العام</label><input id="profile" type="url" placeholder="https://..."><button class="primary" id="addProfile">إضافة الرابط</button><div id="profiles"></div></div></section>
+<section id="tools" class="page"><h1>أدوات سيبرانية</h1><div class="panel"><h3>SHA-256 Hash</h3><textarea id="hashInput" placeholder="اكتب نصاً تجريبياً هنا"></textarea><button class="primary" id="hashBtn">إنشاء البصمة</button><code id="hashOutput"></code><p class="muted">لا تدخل كلمات مرور أو بيانات سرية.</p></div><div class="panel"><h3>محلل النصوص</h3><textarea id="textInput" placeholder="اكتب نصاً للتحليل"></textarea><p id="textStats">عدد الأحرف: 0</p></div></section>
+<section id="linux" class="page"><h1>مرجع أوامر Linux</h1><div class="panel"><p><code>pwd</code> — عرض المسار الحالي</p><p><code>ls</code> — عرض الملفات</p><p><code>cd</code> — تغيير المجلد</p><p><code>mkdir</code> — إنشاء مجلد</p><p><code>cat</code> — عرض محتوى ملف</p><p class="muted">مرجع تعليمي فقط؛ لا ينفّذ أوامر نظام حقيقية.</p></div></section>
+<section id="academy" class="page"><h1>Cyber Academy</h1><div class="panel"><h3>مسارات تعلم مقترحة</h3><ul><li>أساسيات الشبكات و DNS و HTTP</li><li>مبادئ Linux وسطر الأوامر</li><li>التشفير والبصمات الرقمية</li><li>أمن الحسابات والمصادقة متعددة العوامل</li><li>مختبرات CTF قانونية ومصرح بها</li></ul></div></section>
+<section id="security" class="page"><h1>مركز الحماية</h1><div class="panel"><ul><li>استخدم HTTPS عند نشر الموقع.</li><li>لا تضع مفاتيح API أو كلمات مرور داخل ملفات الواجهة.</li><li>استخدم مصادقة موثوقة وصلاحيات محدودة عند إضافة Backend.</li><li>حدّث المكتبات واحتفظ بنسخ احتياطية.</li><li>اختبر فقط الأنظمة التي تملكها أو لديك تصريح بفحصها.</li></ul><p class="muted">هذه إرشادات وليست ضماناً لمنع الاختراق.</p></div></section>
+</main></div><footer>LEENKX <span>•</span> Built for learning</footer><script src="app.js"></script>
+</body></html>
