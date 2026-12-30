@@ -1,0 +1,2 @@
+const items=['سجّل وقت اكتشاف المشكلة ومصدر البلاغ.','وثّق الأصول المتأثرة دون جمع بيانات غير ضرورية.','أبلغ المسؤول المخوّل واتبع خطة الاستجابة.','اعزل النظام المتأثر فقط وفق إجراء معتمد.','تحقق من الاستعادة ودوّن الدروس المستفادة.'];
+export function mountLab(root){const box=root.querySelector('#incidentChecklist');box.innerHTML=items.map((x,i)=>`<label class="mission-row"><input type="checkbox"><span>${i+1}. ${x}</span></label>`).join('');}

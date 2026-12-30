@@ -1,0 +1,1 @@
+export function logActivity(message){const a=JSON.parse(localStorage.getItem('leenkx-activity')||'[]');a.unshift(new Date().toLocaleString('ar-SA')+' — '+message);localStorage.setItem('leenkx-activity',JSON.stringify(a.slice(0,30)));if(window.leenkxRefreshActivity)window.leenkxRefreshActivity();}

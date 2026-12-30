@@ -1,0 +1,7 @@
+export function mountTools(root,log){const $=s=>root.querySelector(s);const digest=async blob=>{if(!crypto.subtle)throw Error('يتطلب HTTPS');const d=await crypto.subtle.digest('SHA-256',blob);return [...new Uint8Array(d)].map(x=>x.toString(16).padStart(2,'0')).join('')};
+$('#hashTextBtn').onclick=async()=>{try{$('#hashResult').textContent=await digest(new TextEncoder().encode($('#hashText').value));log('إنشاء SHA-256 للنص')}catch(e){$('#hashResult').textContent=e.message}};
+$('#hashFile').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{$('#hashResult').textContent=await digest(await f.arrayBuffer());log('إنشاء SHA-256 لملف محلي')}catch(err){$('#hashResult').textContent=err.message}};
+$('#formatJson').onclick=()=>{try{$('#jsonResult').textContent=JSON.stringify(JSON.parse($('#jsonInput').value),null,2);log('تنسيق JSON')}catch(e){$('#jsonResult').textContent='JSON غير صالح: '+e.message}};
+$('#toBase').onclick=()=>{try{$('#baseResult').textContent=btoa(unescape(encodeURIComponent($('#baseInput').value)))}catch(e){$('#baseResult').textContent='تعذر الترميز'}};
+$('#fromBase').onclick=()=>{try{$('#baseResult').textContent=decodeURIComponent(escape(atob($('#baseInput').value.trim())))}catch(e){$('#baseResult').textContent='Base64 غير صالح'}};
+$('#inspectText').oninput=e=>{const s=e.target.value.trim();$('#inspectStats').textContent=`أحرف: ${e.target.value.length} | كلمات: ${s?s.split(/\\s+/).length:0} | أسطر: ${e.target.value?e.target.value.split(/\\n/).length:0}`};}

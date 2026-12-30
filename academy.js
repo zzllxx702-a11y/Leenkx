@@ -1,0 +1,1 @@
+export function mountAcademy(root){root.querySelector('#ctfHint').onclick=()=>root.querySelector('#ctfReply').textContent='تلميح: هي خوارزمية تنتج بصمة ثابتة الطول من البيانات.';root.querySelector('#ctfAnswer').onclick=()=>root.querySelector('#ctfReply').textContent='SHA-256 دالة تجزئة تنتج قيمة 256-bit، وليست تشفيراً قابلاً لفكّه.';}
